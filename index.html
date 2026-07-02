@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#233f32" />
+  <title>Trend Groen | Moodboard Generator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero" id="hero">
+      <div class="brand">Trend Groen</div>
+      <h1>Moodboard Generator</h1>
+      <p>Ontdek jouw tuinstijl en stel stap voor stap een persoonlijk moodboard samen. Aan het einde kun je jouw voorkeuren delen voor een passend ontwerpgesprek.</p>
+      <button class="btn heroBtn" id="startBtn">Start moodboard</button>
+    </header>
+
+    <section class="workspace" id="workspace" hidden>
+      <section class="panel chooser">
+        <div class="topline">
+          <div>
+            <span class="stepcount" id="stepCount">Stap 1 van 11</span>
+            <h2 id="stepTitle"></h2>
+            <p id="stepPrompt"></p>
+          </div>
+          <div class="progress"><span id="progressBar"></span></div>
+        </div>
+        <div class="cards" id="cards"></div>
+        <div class="nav">
+          <button class="btn secondary" id="prevBtn">Vorige</button>
+          <button class="btn primary" id="nextBtn">Volgende</button>
+        </div>
+      </section>
+
+      <aside class="panel preview">
+        <div class="eyebrow">Live moodboard</div>
+        <h2>Jouw selectie</h2>
+        <div class="miniMood" id="miniMood"></div>
+        <p class="note">De gekozen beelden komen direct terug in jouw eindmoodboard.</p>
+      </aside>
+    </section>
+
+    <section class="resultPage" id="resultPage" hidden>
+      <div class="resultHeader">
+        <div>
+          <div class="brand">Trend Groen</div>
+          <h1>Jouw persoonlijke moodboard</h1>
+          <p>Samengesteld op basis van jouw voorkeuren.</p>
+        </div>
+        <div class="stamp">trendgroen.nl</div>
+      </div>
+
+      <div class="moodGrid" id="resultMood"></div>
+      <div class="selectionBox" id="selectionBox"></div>
+
+      <form class="leadForm" id="leadForm">
+        <h2>Bespreek dit moodboard met Trend Groen</h2>
+        <p>Laat je gegevens achter. Dan kunnen we jouw voorkeuren vertalen naar een passend tuinontwerp.</p>
+        <div class="formgrid">
+          <input name="voornaam" placeholder="Voornaam" required>
+          <input name="achternaam" placeholder="Achternaam" required>
+          <input name="email" type="email" placeholder="E-mail" required>
+          <input name="telefoon" placeholder="Telefoon">
+          <input name="straat" placeholder="Straat + huisnummer">
+          <input name="plaats" placeholder="Woonplaats">
+          <select name="adviesgesprek">
+            <option>Ja graag, ik wil een adviesgesprek</option>
+            <option>Nee bedankt</option>
+            <option>Ik ben al klant</option>
+            <option>Ik heb al een afspraak</option>
+          </select>
+          <select name="realisatie">
+            <option>Binnen 6 maanden</option>
+            <option>Binnen 1 jaar</option>
+            <option>Binnen 2 jaar</option>
+            <option>Alleen inspiratie</option>
+          </select>
+        </div>
+        <div class="actions">
+          <button class="btn primary" type="submit">Verstuur aanvraag</button>
+          <button class="btn secondary" type="button" onclick="window.print()">Print / PDF</button>
+          <button class="btn secondary" type="button" id="restartBtn">Opnieuw beginnen</button>
+        </div>
+        <p class="note">Formulierverzending is voorbereid. Voor echte e-mailverzending koppelen we later Formspree of een andere formulierdienst.</p>
+      </form>
+
+      <footer>Trend Groen VOF · Bonksel 2 · 5721 TP Asten · info@trendgroen.nl · 06 278 964 12 · www.trendgroen.nl</footer>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
